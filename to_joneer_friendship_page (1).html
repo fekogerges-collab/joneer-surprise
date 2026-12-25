@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To Joneer 🤍</title>
+<style>
+:root{--pink:#f3a9c7;--deep:#9b496e;--ink:#493443;--paper:#fff9fc}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#fff0f6,#fffafd 55%,#fce8f1);font-family:Tahoma,Arial,sans-serif;color:var(--ink);min-height:100vh;padding:22px 14px}
+main{max-width:720px;margin:0 auto}
+.card{background:rgba(255,255,255,.92);border:1px solid #f5d4e2;border-radius:25px;padding:24px;box-shadow:0 14px 40px #b96d8b18;margin:14px 0}
+.hero{text-align:center;padding:32px 22px}
+.heart{font-size:34px}
+h1{color:var(--deep);font-size:clamp(28px,6vw,42px);margin:8px 0}
+h2{color:var(--deep);font-size:22px;margin:0 0 12px}
+.sub{color:#986b80;line-height:1.9}
+.tag{display:inline-block;background:#fff0f6;color:var(--deep);padding:8px 14px;border-radius:99px;font-size:13px;margin-top:8px}
+.question{padding:16px 0;border-bottom:1px solid #f6e3ec}
+.question:last-child{border:0}
+label{display:block;font-weight:bold;line-height:1.8;margin-bottom:9px}
+textarea{width:100%;min-height:82px;resize:vertical;border:1px solid #edc8d9;border-radius:13px;padding:12px;font:inherit;line-height:1.7;background:#fffdfd;outline:none}
+textarea:focus{border-color:#d77ca3;box-shadow:0 0 0 3px #f9e2ec}
+button{border:0;border-radius:14px;background:var(--deep);color:white;padding:14px 22px;font:inherit;font-weight:bold;cursor:pointer;width:100%;margin-top:15px}
+button:hover{filter:brightness(1.07)}
+.note{font-size:13px;color:#916f80;line-height:1.8}
+#thanks{display:none;text-align:center}
+.message{background:#fff4f8;border-radius:18px;padding:18px;line-height:2.05}
+footer{text-align:center;color:#a77b90;font-size:12px;padding:14px}
+</style>
+</head>
+<body>
+<main>
+<section class="card hero">
+<div class="heart">🤍🌷</div>
+<h1>To Joneer</h1>
+<p class="sub">بمناسبة إننا قربنا نكمل 3 سنين صحوبية<br>Almost 3 years together ✨</p>
+<span class="tag">احم احم.. عندي ليكي كام سؤال 🌚</span>
+</section>
+
+<form id="friendForm" class="card">
+<h2>جاوبيني بصراحة 😂🤍</h2>
+<p class="sub">مفيش إجابات صح أو غلط.. عايز أعرف رأيك بجد.</p>
+<div id="questions"></div>
+<button type="submit">خلصت.. ابعت إجاباتي 🤍</button>
+<p class="note">ملاحظة: دي نسخة جاهزة للتصميم والأسئلة. استقبال إجاباتك عند صاحب الصفحة يحتاج ربطها بخدمة تخزين قبل نشر اللينك.</p>
+</form>
+
+<section class="card" id="thanks">
+<div class="heart">🥹🤍</div>
+<h2>وصلت إجاباتك في الصفحة دي!</h2>
+<p class="sub">شكراً إنك جاوبتي يا Joneer 🌷</p>
+</section>
+
+<section class="card">
+<h2 style="text-align:center">رسالة مخصوص ليكي ❤️</h2>
+<div class="message">
+احم احم 🌚<br><br>
+احنا داخلين على 2027 مع بعض يا بنتتتت 😭🤍<br><br>
+حبيت أقولك إنك كنتي ومازلتي من أحلى الناس اللي عرفتها في حياتي، وإحنا بقالنا فترة حلوة مع بعض، قربنا نكمل 3 سنين صحوبية! ❤️<br><br>
+آه كنا بنتخانق كتير ونختلف على حاجات تافهة 😂، وساعات كنا بنبقى مش طايقين بعض، بس في الآخر مكناش بنخسر بعض، وكنا دايماً بنرجع زي الأول، وده من أكتر الحاجات اللي بحبها في صداقتنا.<br><br>
+عشنا مواقف وضحك وذكريات كتير، وكنتِ دايماً جزء من أيام حلوة بالنسبالي.<br><br>
+عايز أقولك إنك غالية عندي جداً، وإن شاء الله نفضل في حياة بعض ونفضل نرغي ونتخانق ونتصالح ونضحك على نفس الحاجات 😂😭<br><br>
+مستنيكي بققق نكمل 2027 مع بعض، وعقبال سنين كتير أوي يا جونيررر 🌚🤍
+</div>
+</section>
+<footer>Made with friendship 🤍</footer>
+</main>
+<script>
+const qs = [
+"فاكرة أول مرة اتكلمنا فيها؟ كان انطباعك عني إيه؟",
+"إيه أكتر موقف بينا عمرك ما هتنسيه؟",
+"مين فينا بيصالح التاني أكتر؟ 😂",
+"إيه أكتر حاجة بتضحكك فيا؟",
+"لو هتوصفي صداقتنا في 3 كلمات، هتقولي إيه؟",
+"إيه أكتر مرة كنتِ محتاجاني فيها وحسيتي إني جنبك؟",
+"هل في حاجة نفسك تقوليها لي ومقولتيهاش؟",
+"لو رجعنا لأول يوم عرفنا بعض فيه، هتختاري نكون صحاب تاني؟",
+"تتوقعي نفضل أصحاب لحد 2030؟ 🌚",
+"إيه أكتر حاجة نفسك نعملها سوا في 2027؟",
+"لو هتبعتيلي رسالة من قلبك دلوقتي، هتقوليلي إيه؟ 🥹🤍"
+];
+const root=document.getElementById('questions');
+qs.forEach((q,i)=>{
+ const wrap=document.createElement('div'); wrap.className='question';
+ const label=document.createElement('label'); label.htmlFor='a'+i; label.textContent=(i+1)+'. '+q;
+ const area=document.createElement('textarea'); area.id='a'+i; area.name='q'+(i+1); area.placeholder='اكتبي إجابتك هنا...';
+ wrap.append(label,area); root.append(wrap);
+});
+document.getElementById('friendForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const answers=qs.map((q,i)=>({question:q,answer:document.getElementById('a'+i).value.trim()}));
+ const text=answers.map((x,i)=>(i+1)+'. '+x.question+'\n'+(x.answer||'—')).join('\n\n');
+ const blob=new Blob([text],{type:'text/plain;charset=utf-8'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.download='Joneer-answers.txt';a.click();URL.revokeObjectURL(url);
+ document.getElementById('thanks').style.display='block';
+ document.getElementById('thanks').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>
